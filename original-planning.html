@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Original Packet Paws planning excerpts</title><style>body{font:18px/1.4 system-ui;color:#10151c;background:#f4f7fa;margin:24px}h1{font-size:27px}main{display:grid;grid-template-columns:1fr 1fr;gap:24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.45 system-ui}section{background:white;padding:18px;border:1px solid #c9d2dc}@media(max-width:600px){main{grid-template-columns:1fr}}</style></head><body><h1>Original planning → one-shot v1 → three fixes → v2 redesign</h1><p>Preserved planning excerpts, shown before the later redesign. Full files accompany this portfolio.</p><main><section><h2>Original approved GDD</h2><pre># Packet Paws: Reconnect the Cat Café (GDD v1.0, approved)
+
+**Pitch:** Rotate cable tiles to reconnect a cozy cat café&#x27;s router to its cats&#x27; computers before your moves run out.
+
+**Made by / tools:** Nenny: chose the concept, approved the design, directed revisions, evaluated results. Made with AI: Hermes (Nous Research) for concept brainstorming and spec prep; Claude (Anthropic) for development documents and game implementation.
+
+**Audience:** Casual puzzle players, including beginners with no networking knowledge.
+
+**Core loop:** Spot offline cats → select a cable → rotate it 90° clockwise (1 move) → paths and cats update → connect every cat (win) or run out of moves (Game Over) → retry or advance.
+
+**Controls:** Arrows move selection, Enter/Space rotate (canvas focused) · tap a tile to select, then the **Rotate** button · Undo: Z / **Undo** · Pause: P or Esc / **Pause** · Help: H / **Help** · Sound: M / **Sound**. Tapping never rotates.
+
+**Win / lose / score:** Win when every cat is reachable from the router through matching ports. At 0 moves, win is checked first; otherwise Game Over with Retry (no Undo there). Score: 100 per level, once per campaign, +10 per unused move. Best campaign score is saved locally when storage allows.
+
+**Difficulty curve:** L1 4×3, 1 cat, straight + elbows (min 3 taps) · L2 5×4, 2 cats, a T-junction branch and a decoy (min 7) · L3 5×5, 3 cats, two T-junctions, blocks and decoys (min 12). Full level data lives in AGENT_TASKS.md.
+</pre></section><section><h2>Original agent task list</h2><pre># Packet Paws: AGENT_TASKS.md (10 ordered tasks, v1.0 approved)
+
+Build target: one self-contained `packet-paws/index.html` (inline CSS + vanilla JS + HTML5 Canvas). No libraries, CDNs, external fonts/images, fetch calls, build step or installs. Every task leaves the file runnable in Chrome from a local file.
+
+**Conventions used by every task**
+- Coordinates are `(row, col)`, 0-indexed from the top-left cell.
+- Ports are a 4-bit mask: N=1, E=2, S=4, W=8. Rotation is 90° clockwise: N→E→S→W→N, i.e. `((m &lt;&lt; 1) | (m &gt;&gt; 3)) &amp; 15`. Rendering and logic both read the same mask; there is no separate &quot;angle&quot; value that could drift.
+- Cell kinds: `router` (locked, fixed ports), `cat` (locked endpoint, one fixed port, fixed name), `cable` (`straight` / `elbow` / `tee`, rotatable), `block` (locked, no ports), empty (no ports).
+
+---
+
+### T1. Blank Canvas, game loop, CONFIG
+**Goal:** A running skeleton everything else plugs into.
+**Steps:** Create `index.html` with a `&lt;canvas&gt;`, a root container, and one commented `CONFIG` object at the top of the script holding every gameplay/feedback number (`moveBudgetByLevel`, `levelCompletePoints`, `unusedMoveBonus`, `connectionPulseMs`, `maxFrameDeltaMs`, colors, sizes). Add a `state` variable with the values `title | playing | paused | help | gameover | levelcomplete | campaignwin | credits`. Start a `requestAnimationFrame` loop that computes delta time, clamps it to `CONFIG.maxFrameDeltaMs`, and clears/draws a cream background.
+**Acceptance checks:** Page opens with no console errors. The loop runs (a temporary frame counter or `performance.now()` log proves it, then is removed). Changing a CONFIG color visibly changes the background.
+**Out of scope:** Tiles, input, menus.
+
+### T2. Responsive Canvas and static board rendering
+**Goal:** Draw a level board crisply at any size.
+**Steps:** Size the canvas to its CSS box times `devicePixelRatio` on load and on `resize`. Compute a board layout (cell size, origin) that fits the space left between the HUD and the control bar, with no horizontal overflow at 360 px wide or in short landscape (e.g. 740×360). Draw cells with code-only art: cream tiles, teal cable strokes from cell center to each port edge, a router with antenna and lock icon, cat computers with a consistent cat face per name, crates for `block`. Labels (&quot;Offline&quot;/&quot;Online&quot;) sit inside the cat cell away from its port edge so they never cover a cable port.
+**Acceptance checks:** Level 1 renders with correct ports for every tile. Board stays sharp after browser zoom and on a high-DPI screen. No horizontal scrollbar at 360×640, 1280×800, 740×360.
+**Out of scope:** Rotation, connectivity, input.
+
+### T3. Rotation and connectivity logic</pre></section></main></body></html>

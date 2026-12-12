@@ -1,0 +1,308 @@
+[
+  {
+    "title": "Scarlenny Guaragna | Cybersecurity Portfolio",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "assets/packet-paws.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/veterans-hub.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/message-film.jpg",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [],
+    "firstProject": "Packet Paws: Night Dispatch",
+    "file": "index.html"
+  },
+  {
+    "title": "Packet Paws: Night Dispatch | Scarlenny Guaragna",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "assets/packet-paws.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/game-pipeline.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/focus-before.png",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/focus-after.png",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [
+      {
+        "duration": 23.24,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "packet-paws.html"
+  },
+  {
+    "title": "Alvernia Veterans Hub | Scarlenny Guaragna",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "assets/veterans-hub.jpg",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [
+      {
+        "duration": 74.92,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "veterans-hub.html"
+  },
+  {
+    "title": "How Your Message Gets There | Scarlenny Guaragna",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "images": [],
+    "videos": [
+      {
+        "duration": 35.170667,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "short-film.html"
+  },
+  {
+    "title": "Final Reflection \u2014 Scarlenny Guaragna",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "images": [],
+    "videos": [],
+    "file": "final-reflection.html"
+  },
+  {
+    "title": "Scarlenny Guaragna | Cybersecurity Portfolio",
+    "width": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "assets/packet-paws.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/veterans-hub.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/message-film.jpg",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [],
+    "firstProject": "Packet Paws: Night Dispatch",
+    "file": "index.html"
+  },
+  {
+    "title": "Packet Paws: Night Dispatch | Scarlenny Guaragna",
+    "width": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "assets/packet-paws.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/game-pipeline.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/focus-before.png",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/focus-after.png",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [
+      {
+        "duration": 23.24,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "packet-paws.html"
+  },
+  {
+    "title": "Alvernia Veterans Hub | Scarlenny Guaragna",
+    "width": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "assets/veterans-hub.jpg",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [
+      {
+        "duration": 74.92,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "veterans-hub.html"
+  },
+  {
+    "title": "How Your Message Gets There | Scarlenny Guaragna",
+    "width": 768,
+    "scrollWidth": 768,
+    "images": [],
+    "videos": [
+      {
+        "duration": 35.170667,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "short-film.html"
+  },
+  {
+    "title": "Final Reflection \u2014 Scarlenny Guaragna",
+    "width": 768,
+    "scrollWidth": 768,
+    "images": [],
+    "videos": [],
+    "file": "final-reflection.html"
+  },
+  {
+    "title": "Scarlenny Guaragna | Cybersecurity Portfolio",
+    "width": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "assets/packet-paws.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/veterans-hub.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/message-film.jpg",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [],
+    "firstProject": "Packet Paws: Night Dispatch",
+    "file": "index.html"
+  },
+  {
+    "title": "Packet Paws: Night Dispatch | Scarlenny Guaragna",
+    "width": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "assets/packet-paws.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/game-pipeline.jpg",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/focus-before.png",
+        "alt": true,
+        "loaded": true
+      },
+      {
+        "src": "assets/focus-after.png",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [
+      {
+        "duration": 23.24,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "packet-paws.html"
+  },
+  {
+    "title": "Alvernia Veterans Hub | Scarlenny Guaragna",
+    "width": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "assets/veterans-hub.jpg",
+        "alt": true,
+        "loaded": true
+      }
+    ],
+    "videos": [
+      {
+        "duration": 74.92,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "veterans-hub.html"
+  },
+  {
+    "title": "How Your Message Gets There | Scarlenny Guaragna",
+    "width": 390,
+    "scrollWidth": 390,
+    "images": [],
+    "videos": [
+      {
+        "duration": 35.170667,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    "file": "short-film.html"
+  },
+  {
+    "title": "Final Reflection \u2014 Scarlenny Guaragna",
+    "width": 390,
+    "scrollWidth": 390,
+    "images": [],
+    "videos": [],
+    "file": "final-reflection.html"
+  }
+]

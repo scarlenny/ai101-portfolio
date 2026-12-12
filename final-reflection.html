@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Reflection — Scarlenny Guaragna</title>
+<style>
+  :root {
+    --ink: #10151c;
+    --muted: #414b57;
+    --accent: #0b3b6f;
+    --rule: #c9d2dc;
+    --bg: #ffffff;
+    --panel: #f4f7fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible,
+  .skip:focus {
+    outline: 3px solid #b4341f;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--bg);
+    padding: 0.5rem 0.75rem;
+    border: 2px solid var(--accent);
+  }
+  .skip:focus { left: 0.5rem; top: 0.5rem; z-index: 10; }
+  header { border-bottom: 3px solid var(--accent); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); margin: 0 0 0.25rem; line-height: 1.2; }
+  .tagline { color: var(--muted); margin: 0 0 0.75rem; font-size: 1.05rem; }
+  nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; padding: 0; margin: 0; }
+  h2 { font-size: 1.3rem; margin: 2.25rem 0 0.5rem; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin: 1.25rem 0 0.2rem; }
+  p, li { overflow-wrap: break-word; }
+  .meta { color: var(--muted); margin: 0 0 0.4rem; font-size: 0.95rem; }
+  ul.body { margin: 0.3rem 0 0; padding-left: 1.2rem; }
+  .card {
+    background: var(--panel);
+    border-left: 5px solid var(--accent);
+    padding: 0.85rem 1rem;
+    margin: 1rem 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .status {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    background: #0b3b6f;
+    color: #ffffff;
+  }
+  .status.progress { background: #6a4a00; }
+  .note { font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--rule); margin-top: 0.75rem; padding-top: 0.5rem; }
+  footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; color: var(--muted); font-size: 0.9rem; }
+
+  img, video { max-width:100%; height:auto; }
+  video { max-height:75vh; object-fit:contain; background:#10151c; }
+  figure { margin:1.25rem 0; }
+  figcaption { color:var(--muted); font-size:.9rem; }
+  .project { padding:1.5rem 0 2rem; border-bottom:1px solid var(--rule); }
+  .project img { display:block; width:100%; max-height:26rem; object-fit:contain; background:var(--panel); }
+  .project h3 { font-size:1.35rem; }
+  .project-links { display:flex; flex-wrap:wrap; gap:.65rem 1.2rem; }
+  .project-links a { display:inline-flex; min-height:44px; align-items:center; }
+  details { margin:1rem 0; }
+  summary { cursor:pointer; padding:.6rem 0; font-weight:650; }
+  summary:focus-visible { outline:3px solid #b4341f; outline-offset:3px; }
+  .notice { padding:1rem; background:var(--panel); border:1px solid var(--rule); }
+  .project video { width:100%; background:#10151c; }
+  .comparison { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+  @media(max-width:520px) { .comparison { grid-template-columns:1fr; } }
+  ::selection { background:#cce3f8; color:#10151c; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="wrap">
+<header><a href="index.html#ai-work">Back to portfolio</a><h1>Final Reflection</h1></header>
+<main id="main">
+<p>At the beginning of the semester, I used AI the way I used Google. I typed in a question, read the answer, and moved on. I also only used one tool, Claude. Now my toolbox looks very different. I have set up and used Hermes, ChatGPT, Gemini, and Google Flow, and I pick a tool based on what I need instead of always defaulting to one.</p>
+<p>This semester also taught me that I can’t just trust what AI gives me. While I was building my portfolio, I reviewed what it had written about me and noticed that it didn’t clearly say I’m a beginner in Japanese, French, and Italian. Without that detail, a reader could assume I’m more fluent than I really am. What tipped me off was reading it carefully against what I know about myself instead of skimming it. I asked for my levels to be stated clearly, and now the portfolio is accurate. That moment showed me that double-checking isn’t optional.</p>
+<p>The biggest new skill I have is using Flow to create video and audio clips. For my short film, I designed a character named Byte, a café cat who explains how packets travel across the internet. I learned to keep her consistent by using reference images, a character description, and the same style line in every prompt, and to fix one problem at a time when a clip came out wrong. In August, I wouldn’t have known where to start.</p>
+<p>In the future, I want to create VR apps that bring cybersecurity tools into a 3D world. One idea is using Osiris for open-source intelligence in VR on my Meta headset. I want working with cybersecurity tools to feel more fun, like the interfaces in science fiction movies. This is something I want to build, not something I’ve finished yet, but AI tools will help me prototype it faster.</p>
+<p>Going forward, I plan to keep experimenting with new AI tools as much as I can. I want to find out for myself which ones actually help me reach my goals, and I’ll keep checking their work before I trust it.</p>
+<p><a href="FINAL-REFLECTION.md">Download Markdown text</a></p>
+</main>
+</div>
+</body>
+</html>

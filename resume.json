@@ -47,7 +47,11 @@
     {
       "title": "Bibliophile's Haven PostgreSQL Bookstore Database",
       "status": "completed",
-      "tools": ["PostgreSQL", "pgAdmin 4", "SQL"],
+      "tools": [
+        "PostgreSQL",
+        "pgAdmin 4",
+        "SQL"
+      ],
       "actions": [
         "Designed a five-table relational schema",
         "Produced an entity relationship diagram",
@@ -58,7 +62,12 @@
     {
       "title": "AI 101 Lab 3 Portfolio",
       "status": "in progress",
-      "tools": ["HTML", "CSS", "Git", "GitHub Pages"],
+      "tools": [
+        "HTML",
+        "CSS",
+        "Git",
+        "GitHub Pages"
+      ],
       "actions": [
         "Building a single-file, mobile-responsive index.html portfolio",
         "Auditing AI-generated drafts against source documents before publication"
@@ -109,7 +118,13 @@
     }
   ],
   "skills": {
-    "technical": ["SQL", "PostgreSQL", "pgAdmin 4", "Relational schema design", "ERD design"],
+    "technical": [
+      "SQL",
+      "PostgreSQL",
+      "pgAdmin 4",
+      "Relational schema design",
+      "ERD design"
+    ],
     "currentlyDeveloping": [
       "Linux and Kali command line",
       "Bash scripting",
@@ -128,11 +143,26 @@
       "Medical documentation"
     ],
     "languages": [
-      { "language": "Spanish", "level": "native" },
-      { "language": "English", "level": "fluent" },
-      { "language": "French", "level": "beginner" },
-      { "language": "Japanese", "level": "beginner" },
-      { "language": "Italian", "level": "beginner" }
+      {
+        "language": "Spanish",
+        "level": "native"
+      },
+      {
+        "language": "English",
+        "level": "fluent"
+      },
+      {
+        "language": "French",
+        "level": "beginner"
+      },
+      {
+        "language": "Japanese",
+        "level": "beginner"
+      },
+      {
+        "language": "Italian",
+        "level": "beginner"
+      }
     ]
   },
   "questionsToResolve": [
@@ -141,5 +171,11 @@
     "Whether to obtain a corrected re-translation of the Dominican high school transcript",
     "Current class standing at Alvernia University"
   ],
-  "measuredOutcomesAvailable": false
+  "measuredOutcomesAvailable": false,
+  "aiCourseworkHighlights": [
+    "Directed an AI-assisted browser puzzle from a written specification through three documented fixes and a routing-based redesign.",
+    "Tested Packet Paws on Mac/Chrome and a phone; recorded hosted self-tests passed 32 checks.",
+    "Redesigned an Alvernia veterans resource page with task-based navigation, distinct staff roles and keyboard-accessible controls.",
+    "Published coursework on GitHub Pages with documentation, AI-use disclosures, source credits and actual browser demonstrations."
+  ]
 }

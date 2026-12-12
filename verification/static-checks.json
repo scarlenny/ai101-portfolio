@@ -1,0 +1,29 @@
+{
+  "internal_paths": "passed",
+  "image_alt": "passed",
+  "reflection_words": 354,
+  "reflection_preserved_unchanged": true,
+  "classmate_feedback": "empty; no peer fixes claimed",
+  "external_links": [
+    {
+      "url": "https://scarlenny.github.io/packet-paws/",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/scarlenny/packet-paws",
+      "status": 200
+    },
+    {
+      "url": "https://scarlenny.github.io/alvernia-veterans-hub/veterans.html",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/scarlenny/alvernia-veterans-hub",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/scarlenny",
+      "status": 200
+    }
+  ]
+}

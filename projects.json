@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "packet-paws",
+    "title": "Packet Paws: Night Dispatch",
+    "status": "Published \u00b7 v2.1",
+    "image": "assets/packet-paws.jpg",
+    "alt": "Packet Paws v2.1 neighborhood puzzle with cable tiles, status labels and controls.",
+    "live": "https://scarlenny.github.io/packet-paws/",
+    "repo": "https://github.com/scarlenny/packet-paws",
+    "video": "media/packet-paws-gameplay.mp4",
+    "sections": [
+      [
+        "Overview",
+        "Packet Paws: Night Dispatch is a three-night browser puzzle for casual players and beginning networking students. Players select and rotate cable tiles to reconnect a neighborhood before their moves run out. Later nights introduce congestion and show why the route with the fewest hops is not always the fastest."
+      ],
+      [
+        "My role",
+        "I chose the cat-and-networking concept, approved the controls, and directed revisions. I felt the earlier version was too simple and needed better graphics and more substance. I tested the latest build on my Mac in Chrome and on my phone, and reported no issues."
+      ],
+      [
+        "Process",
+        "The project moved from a Game Design Document and agent tasks to a preserved one-shot v1, three recorded fixes, and the v2 redesign. One real problem was phone taps selecting the wrong tile after the board changed size. The fix remeasured the canvas before mapping input. Separate cycles addressed keyboard focus and controls remaining visually enabled after a win."
+      ],
+      [
+        "AI use",
+        "Hermes helped with the concept, specification, requirements review, documentation, and verification. Claude implemented the game and its development tests. I evaluated the results and chose the direction. Whiskers uses the deterministic Dijkstra algorithm to explain delivery costs; it is not a live language-model agent."
+      ],
+      [
+        "Result",
+        "The published build passes 32 built-in self-tests. A silent gameplay clip shows actual automated play, not my personal testing. The original versions and fix evidence remain available. Classmate playtests are not claimed."
+      ],
+      [
+        "What I would do next",
+        "Observe new players without coaching, then refine the instructions and small-screen labels based on where they actually hesitate. I would keep the same small scope rather than add unrelated features."
+      ]
+    ]
+  },
+  {
+    "slug": "veterans-hub",
+    "title": "Alvernia Veterans Hub",
+    "status": "Published \u00b7 student prototype",
+    "image": "assets/veterans-hub.jpg",
+    "alt": "Veterans Hub contact area separating benefits certification from Veterans Center support.",
+    "live": "https://scarlenny.github.io/alvernia-veterans-hub/veterans.html",
+    "repo": "https://github.com/scarlenny/alvernia-veterans-hub",
+    "video": "media/veterans-hub-demo.mp4",
+    "sections": [
+      [
+        "Overview",
+        "This unofficial Alvernia student redesign helps veteran and military-connected visitors find benefits guidance, military-credit information, and community support. The aim is a useful next step rather than a visitor having to understand the university office structure first."
+      ],
+      [
+        "My role",
+        "I chose a combination of two design directions and reviewed the content. I confirmed that Deb Geiger and Bret Krotee both belong on the page with distinct responsibilities. Joseph Berardi remains the separate contact for benefits certification. I also confirmed permission to use the university photographs and logo."
+      ],
+      [
+        "Process",
+        "The redesign adds a dedicated hub to the preserved campus explorer. Three task paths serve prospective students, current students, and visitors seeking community. The current contact revision removes the misleading suggestion that Deb and Bret are conflicting alternatives. Keyboard tabs and a no-JavaScript fallback keep the guides available beyond mouse-only use."
+      ],
+      [
+        "AI use",
+        "Hermes assisted with HTML, CSS, JavaScript, documentation, source checks, and browser verification. I chose the design direction and corrected the contact context. The page does not run an AI model, collect benefit records, decide eligibility, or guarantee transfer credit."
+      ],
+      [
+        "Result",
+        "The site and captioned demo are published. Local core checks passed, and hosted checks verified images, tab switching, phone-width layout, and the JavaScript-off fallback. These automated checks are not a real peer visitor test; that evidence remains pending."
+      ],
+      [
+        "What I would do next",
+        "Ask an unfamiliar visitor to find the certification contact without guidance, record the path they take, and revise any confusing labels before a retest."
+      ]
+    ]
+  },
+  {
+    "slug": "short-film",
+    "title": "How Your Message Gets There",
+    "status": "Assembled \u00b7 author review pending",
+    "image": "assets/message-film.jpg",
+    "alt": "Byte the cat explains packets in the captioned networking film.",
+    "live": "short-film.html",
+    "repo": null,
+    "video": "media/how-your-message-gets-there.mp4",
+    "sections": [
+      [
+        "Overview",
+        "How Your Message Gets There is a short animated explanation for classmates who are new to networking. Byte, a fictional caf\u00e9 cat, introduces one idea: a message is split into packets, forwarded through routers, and reconstructed at its destination."
+      ],
+      [
+        "My role",
+        "I supplied the downloaded clips and Claude script and requested a single edited film with the Canvas deliverables. This version uses the four numbered networking clips rather than the earlier classroom story."
+      ],
+      [
+        "Process",
+        "The four eight-second clips were joined in order with their native audio preserved. A real editing revision added high-contrast captions and a three-second credit card. The before-and-after frames compare the original assembly with the captioned export, not a fabricated regenerated take."
+      ],
+      [
+        "AI use",
+        "The supplied workflow credits Canva for reference images, Google Flow for video and narration, and Claude for script planning. Hermes assisted with local editing, captions, transcription checks and documentation using FFmpeg and Pillow. The source script identifies a planned voice; that setting was not independently verified from the media."
+      ],
+      [
+        "Result",
+        "The export runs about 35 seconds, including credits, with four shots and a fictional-character disclosure. It passed a full decode, and unprompted speech recognition matched the scripted lines. RFC 791 and RFC 9293 support the networking explanation; in-order delivery is a TCP example, not an IP guarantee."
+      ],
+      [
+        "What I would do next",
+        "Listen through the complete cut, check caption timing at each join, and ask a beginner whether the split-route-reassemble explanation is clear."
+      ]
+    ]
+  }
+]

@@ -70,6 +70,24 @@
   .status.progress { background: #6a4a00; }
   .note { font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--rule); margin-top: 0.75rem; padding-top: 0.5rem; }
   footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; color: var(--muted); font-size: 0.9rem; }
+
+  img, video { max-width:100%; height:auto; }
+  video { max-height:75vh; object-fit:contain; background:#10151c; }
+  figure { margin:1.25rem 0; }
+  figcaption { color:var(--muted); font-size:.9rem; }
+  .project { padding:1.5rem 0 2rem; border-bottom:1px solid var(--rule); }
+  .project img { display:block; width:100%; max-height:26rem; object-fit:contain; background:var(--panel); }
+  .project h3 { font-size:1.35rem; }
+  .project-links { display:flex; flex-wrap:wrap; gap:.65rem 1.2rem; }
+  .project-links a { display:inline-flex; min-height:44px; align-items:center; }
+  details { margin:1rem 0; }
+  summary { cursor:pointer; padding:.6rem 0; font-weight:650; }
+  summary:focus-visible { outline:3px solid #b4341f; outline-offset:3px; }
+  .notice { padding:1rem; background:var(--panel); border:1px solid var(--rule); }
+  .project video { width:100%; background:#10151c; }
+  .comparison { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+  @media(max-width:520px) { .comparison { grid-template-columns:1fr; } }
+  ::selection { background:#cce3f8; color:#10151c; }
 </style>
 </head>
 <body>
@@ -85,6 +103,7 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#ai-work">AI Use &amp; Résumé</a></li>
       <li><a href="#service">Work and Service</a></li>
     </ul>
   </nav>
@@ -138,12 +157,16 @@
   <h3>Languages</h3>
   <ul class="body">
     <li>Spanish (native), English</li>
-    <li>French, Japanese, Italian (beginner)</li>
+    <li>French — beginner</li>
+    <li>Japanese — beginner</li>
+    <li>Italian — beginner</li>
   </ul>
 </section>
 
 <section id="projects">
   <h2>Projects</h2>
+<article class="project"><h3><a href="packet-paws.html">Packet Paws: Night Dispatch</a></h3><p class="meta">Published · v2.1</p><a href="packet-paws.html"><img src="assets/packet-paws.jpg" alt="Packet Paws v2.1 neighborhood puzzle with cable tiles, status labels and controls." loading="lazy"></a><p>Packet Paws: Night Dispatch is a three-night browser puzzle for casual players and beginning networking students. Players select and rotate cable tiles to reconnect a neighborhood before their moves run out. Later nights introduce congestion and show why the route with the fewest hops is not always the fastest.</p><div class="project-links"><a href="packet-paws.html">Read the case study</a><a href="https://scarlenny.github.io/packet-paws/">Play the game</a></div></article><article class="project"><h3><a href="veterans-hub.html">Alvernia Veterans Hub</a></h3><p class="meta">Published · student prototype</p><a href="veterans-hub.html"><img src="assets/veterans-hub.jpg" alt="Veterans Hub contact area separating benefits certification from Veterans Center support." loading="lazy"></a><p>This unofficial Alvernia student redesign helps veteran and military-connected visitors find benefits guidance, military-credit information, and community support. The aim is a useful next step rather than a visitor having to understand the university office structure first.</p><div class="project-links"><a href="veterans-hub.html">Read the case study</a><a href="https://scarlenny.github.io/alvernia-veterans-hub/veterans.html">Visit the website</a></div></article><article class="project"><h3><a href="short-film.html">How Your Message Gets There</a></h3><p class="meta">Assembled · author review pending</p><a href="short-film.html"><img src="assets/message-film.jpg" alt="Byte the cat explains packets in the captioned networking film." loading="lazy"></a><p>How Your Message Gets There is a short animated explanation for classmates who are new to networking. Byte, a fictional café cat, introduces one idea: a message is split into packets, forwarded through routers, and reconstructed at its destination.</p><div class="project-links"><a href="short-film.html">Watch the film and read the case study</a></div></article>
+<h3>Earlier coursework</h3>
 
   <div class="card">
     <h3 style="margin-top:0">Bibliophile's Haven, PostgreSQL Bookstore Database</h3>
@@ -165,6 +188,7 @@
   </div>
 </section>
 
+<section id="ai-work"><h2>About &amp; AI Use — AI101</h2><p>I’m Scarlenny Guaragna, a cybersecurity student at Alvernia University working toward an internship. My interests include databases, compliance, networking, and responsible AI use. In AI101, I directed the development of Packet Paws, redesigned a veterans resource page, and assembled an animated short film about network packets. I use Hermes, Claude, and Google Flow to brainstorm, develop, and review work, but generated output still needs checking. I compare information with sources, test working projects, and correct suggestions that miss the context. For example, I clarified that two Veterans Center contacts have different valid roles instead of treating them as conflicting listings. I distinguish my own device testing from automated checks and do not claim peer feedback that has not happened. My goal is to bring that same verification mindset into cybersecurity work.</p><h3>AI project résumé highlights</h3><ul class="body"><li>Directed an AI-assisted browser puzzle from a written specification through three documented fixes and a routing-based redesign.</li><li>Tested Packet Paws on Mac/Chrome and a phone; recorded hosted self-tests passed 32 checks.</li><li>Redesigned an Alvernia veterans resource page with task-based navigation, distinct staff roles and keyboard-accessible controls.</li><li>Published coursework on GitHub Pages with documentation, AI-use disclosures, source credits and actual browser demonstrations.</li></ul><h3>Coursework status</h3><p>The game and website are published; the assembled film is included for review. Real classmate reviews are not claimed. My semester reflection is included below.</p><p><a href="CHANGELOG.md">Read the update change log</a> · <a href="final-reflection.html">Read my semester reflection</a></p></section>
 <section id="service">
   <h2>Work and Service</h2>
 
@@ -199,7 +223,7 @@
 
 <footer>
   <p>Code and coursework: <a href="https://github.com/scarlenny">github.com/scarlenny</a></p>
-  <p>No performance metrics are claimed on this page. The only figures shown (15 personnel, 390 miles) are taken directly from my October 2019 Navy brag sheet.</p>
+  <p>Employment figures (15 personnel, 390 miles) come from my October 2019 Navy brag sheet. Coursework test results are identified separately and are not employment performance claims.</p>
 </footer>
 
 </div>

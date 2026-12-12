@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+project-deliverables/
+ARCHIVE-MANIFEST.json
+assets/extra-chair.jpg

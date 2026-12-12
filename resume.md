@@ -17,6 +17,13 @@ High School Diploma with technical track, 2011
 - Business and compliance coursework: Small Business, Legislation and Ethics
 - Note: the notarized English translation renders this track as "Vocational Studies in Data Entry." See the fact sheet note on translation.
 
+## AI Coursework Highlights
+
+- Directed an AI-assisted browser puzzle from a written specification through three documented fixes and a routing-based redesign.
+- Tested Packet Paws on Mac/Chrome and a phone; recorded hosted self-tests passed 32 checks.
+- Redesigned an Alvernia veterans resource page with task-based navigation, distinct staff roles and keyboard-accessible controls.
+- Published coursework on GitHub Pages with documentation, AI-use disclosures, source credits and actual browser demonstrations.
+
 ## Projects
 
 **Bibliophile's Haven, PostgreSQL Bookstore Database** — Completed
@@ -55,7 +62,7 @@ Personal Care Assistant
 **Technical:** SQL, PostgreSQL, pgAdmin 4, relational schema and ERD design
 **Currently developing:** Linux and Kali command line, Bash scripting, Windows and PowerShell, VirtualBox, Python, Git, Wireshark, networking fundamentals
 **Compliance and records:** HIPAA and Privacy Act training, DON records management, DoD Cyber Awareness Challenge, OPSEC, medical documentation
-**Languages:** Spanish (native), English, French, Japanese, Italian (beginner)
+**Languages:** Spanish (native), English (fluent), French (beginner), Japanese (beginner), Italian (beginner)
 
 ## Note on Metrics
 

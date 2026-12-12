@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.000
+When you hit send, your message doesn't travel in one piece.
+
+2
+00:00:06.000 --> 00:00:08.000
+It's split into packets.
+
+3
+00:00:08.043 --> 00:00:15.043
+Each packet carries an address, and routers pass it along, one hop at a time.
+
+4
+00:00:16.085 --> 00:00:23.085
+Packets can even take different paths.
+
+5
+00:00:24.128 --> 00:00:29.128
+At the end, they're put back together, in order.
